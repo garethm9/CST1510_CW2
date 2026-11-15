@@ -1,0 +1,31 @@
+id,name,full_name,description,private,node_id
+2474719,getpython3.com,python/getpython3.com,getpython3.com page and resources.,False,MDEwOlJlcG9zaXRvcnkyNDc0NzE5
+3698918,community-starter-kit,python/community-starter-kit,Collection of resources for Python community organizers,False,MDEwOlJlcG9zaXRvcnkzNjk4OTE4
+4241382,psf-docs,python/psf-docs,PSF Docs,False,MDEwOlJlcG9zaXRvcnk0MjQxMzgy
+4299040,historic-python-materials,python/historic-python-materials,Contains some old pages from python.org,False,MDEwOlJlcG9zaXRvcnk0Mjk5MDQw
+4389262,psf-chef,python/psf-chef,Chef configuration and cookbooks for the Python Software Foundation,False,MDEwOlJlcG9zaXRvcnk0Mzg5MjYy
+5630360,psfoutreach,python/psfoutreach,PSF Outreach website,False,MDEwOlJlcG9zaXRvcnk1NjMwMzYw
+6127047,pythondotorg,python/pythondotorg,Source code for python.org,False,MDEwOlJlcG9zaXRvcnk2MTI3MDQ3
+7053637,mypy,python/mypy,Optional static typing for Python,False,MDEwOlJlcG9zaXRvcnk3MDUzNjM3
+7567351,raspberryio,python/raspberryio,Source code for raspberry.io,False,MDEwOlJlcG9zaXRvcnk3NTY3MzUx
+8930173,pycon-code-of-conduct,python/pycon-code-of-conduct,pycon code of conduct,False,MDEwOlJlcG9zaXRvcnk4OTMwMTcz
+13414105,peps,python/peps,Python Enhancement Proposals,False,MDEwOlJlcG9zaXRvcnkxMzQxNDEwNQ==
+23242304,psf-salt,python/psf-salt,PSF infrastructure configuration,False,MDEwOlJlcG9zaXRvcnkyMzI0MjMwNA==
+23553472,docsbuild-scripts,python/docsbuild-scripts,Scripts for building the documentation on docs.python.org,False,MDEwOlJlcG9zaXRvcnkyMzU1MzQ3Mg==
+24216135,planet,python/planet,Configuration for Python planets,False,MDEwOlJlcG9zaXRvcnkyNDIxNjEzNQ==
+24604008,typing,python/typing,Python static typing home. Hosts the documentation and a user help forum.,False,MDEwOlJlcG9zaXRvcnkyNDYwNDAwOA==
+28198936,speed.python.org,python/speed.python.org,,False,MDEwOlJlcG9zaXRvcnkyODE5ODkzNg==
+31696383,typeshed,python/typeshed,"Collection of library stubs for Python, with static types",False,MDEwOlJlcG9zaXRvcnkzMTY5NjM4Mw==
+33739295,asyncio,python/asyncio,asyncio historical repository,False,MDEwOlJlcG9zaXRvcnkzMzczOTI5NQ==
+40912239,buildbot,python/buildbot,Fork of BuildBot formerly running on buildbot.python.org,False,MDEwOlJlcG9zaXRvcnk0MDkxMjIzOQ==
+43700638,psf-packages,python/psf-packages,Packages for the PSF infrastructure,False,MDEwOlJlcG9zaXRvcnk0MzcwMDYzOA==
+51875828,typed_ast,python/typed_ast,Modified fork of CPython's ast module that parses `# type:` comments,False,MDEwOlJlcG9zaXRvcnk1MTg3NTgyOA==
+54906742,the-knights-who-say-ni,python/the-knights-who-say-ni,CLA enforcement bot for Python organization projects,False,MDEwOlJlcG9zaXRvcnk1NDkwNjc0Mg==
+58329029,devinabox,python/devinabox,Documentation and tools to help host a sprint on Python core development,False,MDEwOlJlcG9zaXRvcnk1ODMyOTAyOQ==
+60299360,pythontestdotnet,python/pythontestdotnet,source of pythontest.net (resources used for Python test suite),False,MDEwOlJlcG9zaXRvcnk2MDI5OTM2MA==
+61229691,pythonineducation.org,python/pythonineducation.org,The pythonineducation.org website,False,MDEwOlJlcG9zaXRvcnk2MTIyOTY5MQ==
+61442459,tlsproxy,python/tlsproxy,,False,MDEwOlJlcG9zaXRvcnk2MTQ0MjQ1OQ==
+63972479,devguide,python/devguide,The Python developer's guide,False,MDEwOlJlcG9zaXRvcnk2Mzk3MjQ3OQ==
+65913794,overload-sig,python/overload-sig,"Discussion about discussion overload, see https://mail.python.org/mm3/mailman3/lists/overload-sig@python.org/",False,MDEwOlJlcG9zaXRvcnk2NTkxMzc5NA==
+65949828,pyperformance,python/pyperformance,Python Performance Benchmark Suite,False,MDEwOlJlcG9zaXRvcnk2NTk0OTgyOA==
+67442350,release-tools,python/release-tools,Scripts for making (C)Python releases,False,MDEwOlJlcG9zaXRvcnk2NzQ0MjM1MA==
