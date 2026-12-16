@@ -36,7 +36,19 @@ else:
     with register_tab:
         with st.form("register_form"):
             new_name = st.text_input("Choose a username")
-            new_password = st.text_input("Choose a password (8+ characters)", type="password")
+            new_password = st.text_input(
+            "Choose a password",
+            type="password"
+            )
+
+            st.caption("""
+            Password requirements:
+  -         At least 8 characters
+-           One uppercase letter
+  -         One lowercase letter
+-           One number
+-           One special character
+            """)
             confirm = st.text_input("Confirm password", type="password")
             registered = st.form_submit_button("Register")
         if registered:

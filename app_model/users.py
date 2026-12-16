@@ -2,6 +2,7 @@
 import sqlite3
 import bcrypt
 import os
+import re
 
 from pathlib import Path
 from io import BytesIO
@@ -217,18 +218,20 @@ def delete_user(conn, username):
     cur.close()
 
 
-# ---- Register and Login ----------------------------------------------------
+# Register and Login
 
 def register_user(conn, username, password):
-    """Register a new user. Returns (success, message)."""
+    """Register a new user with password validation."""
 
     username = username.strip()
 
     if username == "":
         return False, "Username cannot be empty."
 
-    if len(password) < 8:
-        return False, "Password must be at least 8 characters."
+    valid, message = validate_password(password)
+
+    if not valid:
+        return False, message
 
     try:
         add_user(
@@ -247,14 +250,34 @@ def register_user(conn, username, password):
 
 
 def login_user(conn, username, password):
-    """Check username and password."""
+    """Check username and password during login."""
 
-    user = get_user(conn, username.strip())
+    username = username.strip()
 
-    if user is not None and is_valid_hash(password, user[2]):
-        return True, "Welcome back!"
+    if username == "" or password == "":
+        return False, "Please enter your username and password."
 
-    return False, "Wrong username or password."
+    try:
+        # Find the user in the database
+        user = get_user(conn, username)
+
+        if user is None:
+            return False, "Username not found."
+
+        # Password hash is stored in column index 2
+        stored_hash = user[2]
+
+        # Verify the entered password using bcrypt
+        if not is_valid_hash(password, stored_hash):
+            return False, "Incorrect password. Please try again."
+
+        return True, "Login successful."
+
+    except (ValueError, TypeError):
+        return False, "Unable to verify password. Please contact support."
+
+    except sqlite3.Error as e:
+        return False, f"Database error: {e}"
 
 
 # ---- Migration -------------------------------------------------------------
@@ -286,3 +309,24 @@ def migrate_users_file(conn, path):
                 added += 1
 
     return added
+
+
+def validate_password(password):
+    """Validate password using regex categories."""
+
+    if len(password) < 8:
+        return False, "Password must contain at least 8 characters."
+
+    if not re.search(r"[A-Z]", password):
+        return False, "Password must contain at least one uppercase letter."
+
+    if not re.search(r"[a-z]", password):
+        return False, "Password must contain at least one lowercase letter."
+
+    if not re.search(r"[0-9]", password):
+        return False, "Password must contain at least one number."
+
+    if not re.search(r"[^A-Za-z0-9]", password):
+        return False, "Password must contain at least one special character."
+
+    return True, "Password is valid."
