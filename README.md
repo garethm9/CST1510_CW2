@@ -10,9 +10,9 @@ This app is meant for any organisation or anyone that uses github with multiple 
 [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/built%20with-Streamlit-ff4b4b.svg)](https://streamlit.io/)
 
-[Live App](https://your-app.streamlit.app) · [Demo Video](https://link-to-video) · [Report a Bug](https://github.com/your-username/your-repo/issues)
+[Demo Video](https://link-to-video) · [Report a Bug](https://github.com/your-username/your-repo/issues)
 
-<img src="docs/screenshot-dashboard.png" alt="Dashboard screenshot" width="800">
+<img src="C:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2026-12-16 194836.png" alt="Dashboard screenshot" width="800">
 
 </div>
 
@@ -50,7 +50,7 @@ Two or three sentences: the problem the app solves, who it is for, and the data 
 **Prerequisites:** Python 3.11+ and Git.
 
 ```bash
-git clone https://github.com/your-username/your-repo.git
+git clone https://github.com/garethm9/CST1510_CW2.git
 cd your-repo
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
@@ -76,7 +76,7 @@ API_KEY = "your-key-here"
 4. Add profile picture
 5. Open the **Chat AI** page to ask questions about the data.
 
-<img src="docs/screenshot-login.png" alt="Login page" width="400"> <img src="docs/screenshot-chat.png" alt="Chat AI page" width="400">
+<img src="C:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2026-12-16 195426.png" alt="Login page" width="400"> <img src="C:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2026-12-16 195329.png" alt="Chat AI page" width="400">
 
 ## Project Structure
 
