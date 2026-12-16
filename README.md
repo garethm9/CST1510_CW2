@@ -12,7 +12,7 @@ This app is meant for any organisation or anyone that uses github with multiple 
 
 [Demo Video](https://link-to-video) · [Report a Bug](https://github.com/your-username/your-repo/issues)
 
-<img src="C:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2026-12-16 194836.png" alt="Dashboard screenshot" width="800">
+<img src=!["Dashboard screenshot" width="800">](<Screenshot 2026-12-16 194836.png>)
 
 </div>
 
