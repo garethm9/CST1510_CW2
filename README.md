@@ -12,7 +12,7 @@ This app is meant for any organisation or anyone that uses github with multiple 
 
 [Demo Video](https://link-to-video) · [Report a Bug](https://github.com/your-username/your-repo/issues)
 
-<img src=!["Dashboard screenshot" width="800">](<Screenshot 2026-12-16 194836.png>)
+<img src=![Dashboard screenshot width="800">](<Screenshot 2026-12-16 194836.png>)
 
 </div>
 
@@ -76,7 +76,7 @@ API_KEY = "your-key-here"
 4. Add profile picture
 5. Open the **Chat AI** page to ask questions about the data.
 
-<img src="C:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2026-12-16 195426.png" alt="Login page" width="400"> <img src="C:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2026-12-16 195329.png" alt="Chat AI page" width="400">
+<img src=![Login Page width="400">](<Screenshot 2026-12-16 195426.png>) <img src=![Chat AI page width="400">](<Screenshot 2026-12-16 195329.png>)
 
 ## Project Structure
 
